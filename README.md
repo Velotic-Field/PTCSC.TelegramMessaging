@@ -2,7 +2,7 @@
 
 This ThingWorx building block sends alert and scheduled messages to a Telegram chat. It includes a Manager for bot configuration and a Thing Shape for enabling notifications on individual Things.
 
-[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.TelegramMessaging/releases/tag/v1.0.0) ? [User manual](https://github.com/Velotic-Field/PTCSC.TelegramMessaging/releases/download/v1.0.0/PTCSC.TelegramMessagingAppV1.0.0_UserManual.docx)
+[Release v1.0.0](https://github.com/Velotic-Field/PTCSC.TelegramMessaging/releases/tag/v1.0.0) · [User manual](https://github.com/Velotic-Field/PTCSC.TelegramMessaging/releases/download/v1.0.0/PTCSC.TelegramMessagingAppV1.0.0_UserManual.docx)
 
 ## Requirements
 
